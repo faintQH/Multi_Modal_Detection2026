@@ -1,0 +1,13 @@
+/data/
+/weights/
+/.venv/
+/outputs/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npz
+.env*
+
+/final/*.docx
+/final/*.pptx

@@ -1,0 +1,31 @@
+nc: 12
+channels: 7
+names:
+  0: person
+  1: boat
+  2: animal
+  3: seat
+  4: sign
+  5: bicycle
+  6: car
+  7: ball
+  8: light
+  9: garbage can
+  10: uav
+  11: tricycle
+mmd:
+  augment: true
+  jitter:
+    hgain: 0.015
+    sgain: 0.7
+    vgain: 0.4
+    ir_gain: 0.15
+    ir_gamma: 0.2
+    ir_shift: 0.0
+    depth_quant: 3
+    depth_hole: 0.05
+    p: 0.5
+  modality_dropout:
+    p_rgb: 0.03
+    p_ir: 0.08
+    p_depth: 0.08
